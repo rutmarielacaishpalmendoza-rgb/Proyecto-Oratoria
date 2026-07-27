@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Oratoria y Comunicación</title>
+
+<link rel="stylesheet" href="stilo.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎤 Oratoria y Técnicas para Hablar en Público</h1>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+<a href="#oratoria">Oratoria</a>
+<a href="#tecnicas">Técnicas</a>
+<a href="#quiz">Quiz</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+
+<section id="inicio" class="tarjeta">
+
+<img src="img/oratoria.jpg">
+
+<h2>Bienvenido</h2>
+
+<p>
+Aprende técnicas para expresarte mejor,
+perder el miedo y comunicar tus ideas con seguridad.
+</p>
+
+</section>
+
+
+
+<section id="oratoria" class="tarjeta">
+
+<h2>¿Qué es la oratoria?</h2>
+
+<p>
+La oratoria es el arte y la habilidad de hablar en público de forma clara, persuasiva y efectiva. Su objetivo es comunicar ideas, informar, convencer, motivar o entretener a una audiencia.
+
+Una buena oratoria implica varios elementos:
+
+Claridad: expresar las ideas de manera fácil de entender.
+Buena dicción: pronunciar las palabras correctamente.
+Lenguaje corporal: usar gestos, postura y contacto visual para reforzar el mensaje.
+Control de la voz: variar el tono, el volumen y el ritmo para mantener el interés.
+Confianza: transmitir seguridad al hablar.
+</p>
+
+</section>
+
+
+
+<section id="tecnicas" class="tecnicas">
+    <h2> Técnicas para Hablar en Público</h2>
+    <p class="subtitulo">
+        Domina estas técnicas para comunicarte con seguridad, captar la atención del público
+        y realizar presentaciones memorables.
+    </p>
+
+    <div class="contenedor-tecnicas">
+
+        <div class="tarjeta">
+            <span class="icono"></span>
+            <h3>Prepara tu tema</h3>
+            <p>
+                Investiga, organiza tus ideas y ensaya previamente. Conocer el contenido
+                aumenta tu confianza y permite responder preguntas con seguridad.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono">
+            </span>
+            <h3>Mantén contacto visual</h3>
+            <p>
+                Mirar a la audiencia crea confianza, demuestra seguridad y mantiene la
+                atención de quienes te escuchan. Evita leer todo el tiempo.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono"></span>
+            <h3>Controla tu voz</h3>
+            <p>
+                Habla con claridad, utiliza un volumen adecuado y cambia el tono de voz
+                para destacar las ideas importantes y evitar una presentación monótona.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono"></span>
+            <h3>Controla los nervios</h3>
+            <p>
+                Respira profundamente, mantén una postura firme y recuerda que los nervios
+                son normales. Con preparación podrás transmitir seguridad.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono"></span>
+            <h3>Practica constantemente</h3>
+            <p>
+                Ensaya frente a un espejo, grábate o presenta ante familiares y amigos.
+                La práctica continua mejora tu expresión, confianza y fluidez.
+            </p>
+        </div>
+
+        <div class="tarjeta">
+            <span class="icono"></span>
+            <h3>Conecta con tu audiencia</h3>
+            <p>
+                Utiliza ejemplos, preguntas o pequeñas historias para captar el interés
+                del público y lograr que tu mensaje sea recordado.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<section id="quiz" class="tarjeta">
+
+<h2>📝 Quiz de Autoevaluación</h2>
+
+<p>
+¿Cuál es una buena técnica para hablar en público?
+</p>
+
+<button onclick="respuesta('bien')">
+Practicar antes de presentar
+</button>
+
+<button onclick="respuesta('mal')">
+Hablar sin preparación
+</button>
+
+<h3 id="resultado"></h3>
+
+</section>
+
+
+
+
+<section id="contacto" class="tarjeta">
+
+<h2>📩 Formulario de contacto</h2>
+
+<form id="formulario">
+
+<input 
+type="text"
+id="nombre"
+placeholder="Nombre"
+required>
+
+<input 
+type="email"
+id="correo"
+placeholder="Correo"
+required>
+
+<textarea
+id="mensaje"
+placeholder="Mensaje"
+required>
+</textarea>
+
+<button type="submit">
+Enviar
+</button>
+
+</form>
+
+<p id="mensajeForm"></p>
+
+</section>
+
+
+
+<footer>
+
+<p>
+Proyecto educativo de Oratoria © 2026
+</p>
+
+</footer>
+
+
+
+<script src="scrip.js"></script>
+
+</body>
+
+</html>
