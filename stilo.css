@@ -11,7 +11,7 @@ font-family:'Segoe UI', sans-serif;
 
 body{
 
-background:#fff1f8;
+background:#a1e5e5;
 
 color:#444;
 
@@ -22,11 +22,35 @@ header{
 
 background:#c8e7ff;
 
-padding:25px;
+padding:20px;
 
 text-align:center;
 
 border-radius:0 0 30px 30px;
+
+position:fixed; /* hace que persiga */
+
+top:0;
+
+left:0;
+
+width:100%;
+
+z-index:1000;
+
+}
+body{
+
+background:#fff1f8;
+
+color:#444;
+
+padding-top:150px;
+
+}
+header{
+
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
 
 }
 
